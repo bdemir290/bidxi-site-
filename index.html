@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bid XI — Football Auction Draft Game</title>
-  <meta name="description" content="Bid XI: Manage your budget, bid on players in live auctions, and build the strongest starting XI. Play vs AI, two-player on one device, or online with friends." />
+  <title>Bid FC: Football Game | Football Auction Draft Game</title>
+  <meta name="description" content="Bid FC: Football Game: bid on players with a $20 budget and build the strongest five-player squad. Play vs the AI on five difficulty levels, two-player on one device, or online. Daily missions, weekly events and achievements." />
   <link rel="icon" href="logo.png" />
   <style>
     :root{
@@ -59,11 +59,11 @@
       <button id="btn-en" class="active" onclick="setLang('en')">EN</button>
       <button id="btn-tr" onclick="setLang('tr')">TR</button>
     </div>
-    <img class="logo" src="logo.png" alt="Bid XI logo" />
-    <h1>BID XI</h1>
-    <p data-i18n="tagline">Build the best XI through auctions.</p>
+    <img class="logo" src="logo.png" alt="Bid FC: Football Game logo" />
+    <h1>BID FC</h1>
+    <p data-i18n="tagline">Build the strongest five through auctions.</p>
     <div class="badges">
-      <span class="badge">iOS</span>
+      <span class="badge">iPhone · Android · Web</span>
       <span class="badge" data-i18n="b1">Single Player</span>
       <span class="badge" data-i18n="b2">Two Player</span>
       <span class="badge" data-i18n="b3">Online</span>
@@ -77,21 +77,21 @@
         <div class="num">1</div>
         <div>
           <h3 data-i18n="s1t">The auction begins</h3>
-          <p data-i18n="s1b">Players come up one by one. On your turn, bid or pass — the highest bidder signs that player.</p>
+          <p data-i18n="s1b">Players come up one by one. On your turn, bid or pass. The highest bidder signs that player.</p>
         </div>
       </div>
       <div class="step">
         <div class="num">2</div>
         <div>
           <h3 data-i18n="s2t">Build your squad</h3>
-          <p data-i18n="s2b">Collect 5 players with a $20 budget: 2 Forwards · 2 Midfielders · 1 Defender. Spend wisely — don't run out.</p>
+          <p data-i18n="s2b">Collect 5 players with a $20 budget: 2 Forwards · 2 Midfielders · 1 Defender. Spend wisely, don't run out.</p>
         </div>
       </div>
       <div class="step">
         <div class="num">3</div>
         <div>
           <h3 data-i18n="s3t">Win</h3>
-          <p data-i18n="s3b">When squads are full, total ratings are compared. The stronger XI wins the match.</p>
+          <p data-i18n="s3b">When squads are full, total ratings are compared. The stronger five wins the match.</p>
         </div>
       </div>
     </div>
@@ -104,7 +104,7 @@
         <div class="card">
           <div class="emoji">🤖</div>
           <h3 data-i18n="f1t">Single Player</h3>
-          <p data-i18n="f1b">Test your strategy against a smart AI opponent.</p>
+          <p data-i18n="f1b">Five difficulty levels, from Easy to Legendary. Easy and Normal never cost lives.</p>
         </div>
         <div class="card">
           <div class="emoji">👬</div>
@@ -114,12 +114,22 @@
         <div class="card">
           <div class="emoji">🌐</div>
           <h3 data-i18n="f3t">Online</h3>
-          <p data-i18n="f3b">Add friends by username and play live matches.</p>
+          <p data-i18n="f3b">Play online matches or invite friends by username. If nobody is online, a clearly labelled AI opponent joins.</p>
         </div>
         <div class="card">
           <div class="emoji">🏆</div>
           <h3 data-i18n="f4t">Ranks & XP</h3>
-          <p data-i18n="f4b">Win matches, level up, and climb the leaderboard.</p>
+          <p data-i18n="f4b">Climb seven divisions. The leaderboard ranks players by rank.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">🎯</div>
+          <h3 data-i18n="f5t">Missions & Events</h3>
+          <p data-i18n="f5b">Three new missions every day and a new single-player event every week, with bonus XP.</p>
+        </div>
+        <div class="card">
+          <div class="emoji">🏅</div>
+          <h3 data-i18n="f6t">Achievements</h3>
+          <p data-i18n="f6b">Unlock 15 achievements, from your first win to beating the Legendary AI.</p>
         </div>
       </div>
     </div>
@@ -128,9 +138,12 @@
   <footer>
     <div class="foot-links">
       <a href="privacy.html" data-i18n="privacy">Privacy Policy</a>
+      <a href="privacy.html#delete" data-i18n="delete">Delete account</a>
+      <a href="https://bidfc.com" data-i18n="web">Play in your browser</a>
       <a href="mailto:berkeedeemir@gmail.com" data-i18n="contact">Contact</a>
     </div>
-    <div data-i18n="rights">© 2026 İstanbyte · Bid XI. All rights reserved.</div>
+    <div data-i18n="indep" style="margin-bottom:8px">Bid FC is an independent game. It is not affiliated with or endorsed by any club, league, player or football organisation.</div>
+    <div data-i18n="rights">© 2026 İstanbyte · Bid FC: Football Game. All rights reserved.</div>
   </footer>
 
   <script>
@@ -140,18 +153,21 @@
         b1:"Tek Oyunculu", b2:"İki Kişilik", b3:"Çevrimiçi",
         howTitle:"Nasıl Oynanır?",
         s1t:"Açık artırma başlar",
-        s1b:"Futbolcular tek tek sahneye çıkar. Sıra sende teklif ver ya da pas geç — en yüksek teklifi veren o futbolcuyu kapar.",
+        s1b:"Futbolcular tek tek sahneye çıkar. Sıra sende teklif ver ya da pas geç; en yüksek teklifi veren o futbolcuyu kapar.",
         s2t:"Kadronu kur",
         s2b:"$20 bütçeyle 5 futbolcu topla: 2 Forvet · 2 Orta Saha · 1 Defans. Parayı akıllı harca, bütçeni tüketme.",
         s3t:"Kazan",
         s3b:"Kadro dolunca toplam reyting karşılaştırılır. Daha güçlü 5'liyi kuran maçı kazanır.",
         featTitle:"Özellikler",
-        f1t:"Tek Oyunculu", f1b:"Akıllı yapay zekaya karşı stratejini test et.",
+        f1t:"Tek Oyunculu", f1b:"Kolay'dan Efsane'ye beş zorluk seviyesi. Kolay ve Normal can harcamaz.",
         f2t:"İki Kişilik", f2b:"Aynı cihazda sırayla, arkadaşınla kapış.",
-        f3t:"Çevrimiçi", f3b:"Arkadaşlarını kullanıcı adıyla ekle, canlı maç yap.",
-        f4t:"Sıralama & XP", f4b:"Maç kazan, seviye atla, lider tablosunda yüksel.",
-        privacy:"Gizlilik Politikası", contact:"İletişim",
-        rights:"© 2026 İstanbyte · Bid XI. Tüm hakları saklıdır."
+        f3t:"Çevrimiçi", f3b:"Online maç oyna ya da arkadaşlarını kullanıcı adıyla davet et. O an kimse yoksa açıkça etiketli bir yapay zekâ rakip katılır.",
+        f4t:"Sıralama & XP", f4b:"Yedi ligde yüksel. Sıralama tablosu oyuncuları rütbeye göre dizer.",
+        f5t:"Görevler & Etkinlikler", f5b:"Her gün 3 yeni görev, her hafta yeni bir tek oyunculu etkinlik ve bonus XP.",
+        f6t:"Başarımlar", f6b:"İlk galibiyetinden Efsane yapay zekâyı yenmeye kadar 15 başarımı aç.",
+        privacy:"Gizlilik Politikası", contact:"İletişim", delete:"Hesabı sil", web:"Tarayıcıda oyna",
+        indep:"Bid FC bağımsız bir oyundur. Hiçbir kulüp, lig, oyuncu ya da futbol kuruluşuyla bağlantısı yoktur ve onlar tarafından desteklenmez.",
+        rights:"© 2026 İstanbyte · Bid FC: Football Game. Tüm hakları saklıdır."
       }
     };
     // English defaults are the HTML text itself.
@@ -167,10 +183,10 @@
       document.documentElement.lang = lang;
       document.getElementById('btn-en').classList.toggle('active', lang === 'en');
       document.getElementById('btn-tr').classList.toggle('active', lang === 'tr');
-      try { localStorage.setItem('bidxi.lang', lang); } catch(e){}
+      try { localStorage.setItem('soccerauction.lang', lang); } catch(e){}
     }
     // Restore saved preference (default English).
-    setLang((()=>{ try { return localStorage.getItem('bidxi.lang') || 'en'; } catch(e){ return 'en'; } })());
+    setLang((()=>{ try { return localStorage.getItem('soccerauction.lang') || 'en'; } catch(e){ return 'en'; } })());
   </script>
 </body>
 </html>
